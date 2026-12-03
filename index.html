@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EcoCECy: guía interactiva para separar residuos y mejorar el cuidado del entorno escolar.">
+  <title>EcoCECy | Una escuela más limpia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="EcoCECy, inicio"><span class="brand-mark">✳</span><span>eco<span class="brand-light">CECy</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="Navegación principal">
+      <a href="#problema">El problema</a><a href="#separa">Separa</a><a href="#calculadora">Calculadora</a><a href="#reto">Reto</a>
+    </nav>
+    <a class="nav-cta" href="#separa">Comenzar <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> PEQUEÑAS ACCIONES, GRAN CAMBIO</div>
+        <h1>Una escuela más limpia <em>empieza contigo.</em></h1>
+        <p class="hero-text">Aprende a separar tus residuos, descubre cuánto puedes aprovechar y convierte tus hábitos diarios en un impacto positivo para la comunidad escolar.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#separa">Aprender a separar <span>→</span></a><a class="text-link" href="#problema">Conoce el proyecto <span>↓</span></a></div>
+        <div class="hero-note"><div class="avatars"><span>♻</span><span>🌱</span><span>💧</span></div><span>El cambio se construye entre todos.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustración de una planta creciendo en una maceta reciclada">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="sun-disc"></div><div class="plant-emoji">🌿</div>
+        <div class="floating-card card-top"><span class="mini-icon">♻</span><span><b>Separar importa</b><small>Cada residuo cuenta</small></span></div>
+        <div class="floating-card card-bottom"><span class="mini-icon mint">✓</span><span><b>Hábitos sostenibles</b><small>Un día a la vez</small></span></div>
+        <span class="sparkle sparkle-a">✦</span><span class="sparkle sparkle-b">✳</span>
+      </div>
+      <div class="hero-bottom"><span>01 / CONCIENCIA AMBIENTAL</span><span>DESLIZA PARA DESCUBRIR <b>↓</b></span></div>
+    </section>
+
+    <section class="problem section" id="problema">
+      <div class="section-kicker">01 — ¿POR QUÉ HACEMOS ESTO?</div>
+      <div class="problem-grid"><div><h2>El problema no es la basura. <em>Es no saber qué hacer con ella.</em></h2></div><div class="problem-copy"><p>En los espacios escolares se generan residuos todos los días: envases, papel, restos de comida y envolturas. Cuando se mezclan, se dificulta su aprovechamiento y aumenta la contaminación.</p><p>EcoCECy propone una herramienta sencilla para que la comunidad escolar aprenda a identificar, separar y reducir sus residuos desde acciones cotidianas.</p></div></div>
+      <div class="stat-row"><div class="stat"><strong>01</strong><span>Identifica el residuo</span></div><div class="stat"><strong>02</strong><span>Sepáralo correctamente</span></div><div class="stat"><strong>03</strong><span>Reduce y reutiliza</span></div></div>
+    </section>
+
+    <section class="guide section" id="separa">
+      <div class="section-kicker">02 — APRENDE HACIENDO</div>
+      <div class="section-heading"><div><h2>¿Dónde va <em>cada residuo?</em></h2><p>Selecciona un material y descubre cómo manejarlo.</p></div><span class="section-index">GUÍA INTERACTIVA ↘</span></div>
+      <div class="guide-layout">
+        <div class="waste-options" role="group" aria-label="Selecciona un tipo de residuo">
+          <button class="waste-option active" data-waste="papel"><span class="waste-icon paper">▤</span><span><b>Papel y cartón</b><small>Hojas, cajas, cuadernos</small></span><span class="option-arrow">↗</span></button>
+          <button class="waste-option" data-waste="plastico"><span class="waste-icon plastic">◇</span><span><b>Plástico</b><small>Botellas y envases</small></span><span class="option-arrow">↗</span></button>
+          <button class="waste-option" data-waste="organico"><span class="waste-icon organic">✿</span><span><b>Orgánicos</b><small>Cáscaras y restos de comida</small></span><span class="option-arrow">↗</span></button>
+          <button class="waste-option" data-waste="especial"><span class="waste-icon special">⌁</span><span><b>Residuos especiales</b><small>Pilas y electrónicos</small></span><span class="option-arrow">↗</span></button>
+        </div>
+        <article class="waste-detail" aria-live="polite"><div class="detail-top"><span class="detail-label">CLASIFICACIÓN</span><span class="detail-number" id="detailNumber">01 / 04</span></div><div class="detail-illustration" id="detailIllustration">📄</div><h3 id="detailTitle">Papel y cartón</h3><p id="detailDescription">Deposítalos limpios y secos en el contenedor destinado a papel y cartón.</p><div class="tip-box"><span>✦ CONSEJO</span><p id="detailTip">Aprovecha ambos lados de las hojas antes de reciclarlas.</p></div></article>
+      </div>
+    </section>
+
+    <section class="calculator section" id="calculadora">
+      <div class="section-kicker">03 — MIDE TUS HÁBITOS</div>
+      <div class="calculator-grid"><div class="calculator-intro"><h2>Lo que separas <em>sí hace diferencia.</em></h2><p>Registra cuántos materiales separas en una semana. La calculadora te mostrará el total y una meta para seguir mejorando.</p><div class="calculator-decoration">♻</div></div>
+        <div class="calculator-card"><div class="calc-head"><div><span class="detail-label">TU REGISTRO SEMANAL</span><h3>Mi semana sostenible</h3></div><span class="week-tag">7 DÍAS</span></div>
+          <label class="range-label" for="paperRange"><span>📄 Hojas de papel</span><b id="paperValue">10</b></label><input id="paperRange" type="range" min="0" max="100" value="10">
+          <label class="range-label" for="bottleRange"><span>🧴 Botellas de plástico</span><b id="bottleValue">5</b></label><input id="bottleRange" type="range" min="0" max="50" value="5">
+          <label class="range-label" for="canRange"><span>🥫 Latas</span><b id="canValue">3</b></label><input id="canRange" type="range" min="0" max="50" value="3">
+          <div class="calc-result"><div><small>TOTAL DE MATERIALES SEPARADOS</small><strong id="totalMaterials">18</strong></div><div class="result-message" id="resultMessage">¡Buen comienzo! Sigue así 🌱</div></div>
+          <button class="button button-dark" id="saveRecord">Guardar mi registro <span>→</span></button><p class="saved-note" id="savedNote" aria-live="polite">Tu registro se guarda solamente en este dispositivo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="challenge section" id="reto">
+      <div class="section-kicker">04 — PON A PRUEBA LO QUE SABES</div>
+      <div class="challenge-grid"><div><h2>Un pequeño reto para <em>grandes cambios.</em></h2><p>Responde estas preguntas rápidas y comprueba cuánto sabes sobre el manejo responsable de residuos.</p><div class="challenge-stamp">APRENDE · SEPARA · TRANSFORMA</div></div>
+        <div class="quiz-card"><div class="quiz-progress"><span id="questionCount">PREGUNTA 1 DE 3</span><div class="progress-track"><span id="progressBar"></span></div></div><h3 id="questionText">¿Qué debes hacer antes de depositar una botella de plástico para reciclarla?</h3><div class="answers" id="answers"><button class="answer" data-answer="0">Dejarla llena de líquido</button><button class="answer" data-answer="1">Vaciarla y, si es posible, enjuagarla</button><button class="answer" data-answer="2">Mezclarla con restos de comida</button></div><p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p><button class="button button-primary quiz-next" id="nextQuestion" disabled>Siguiente pregunta <span>→</span></button><div class="quiz-finish" id="quizFinish" hidden><strong id="finalScore"></strong><button class="button button-dark" id="restartQuiz">Volver a intentar ↻</button></div></div>
+      </div>
+    </section>
+
+    <section class="final-cta"><div class="cta-leaf">✳</div><div class="section-kicker">EL CAMBIO COMIENZA EN NUESTRA ESCUELA</div><h2>No necesitas hacerlo perfecto.<br><em>Solo empezar.</em></h2><a href="#inicio" class="button button-light">Volver al inicio ↑</a></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#inicio"><span class="brand-mark">✳</span><span>eco<span class="brand-light">CECy</span></span></a><p>Proyecto escolar de educación ambiental.</p><span>HECHO PARA APRENDER Y ACTUAR · 2026</span></footer>
+</body>
+</html>
